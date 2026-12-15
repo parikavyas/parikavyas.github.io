@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const t = visibleWonderTopics().find((x) => x.slug === topic);
   if (!t) return {};
   return {
-    ...canonical(`/wonder-and-purpose/${t.slug}`),
+    ...canonical(`/sandbox/${t.slug}`),
     title: t.title,
     description: t.description,
     robots: t.status === "draft" ? { index: false, follow: false } : undefined,
@@ -105,7 +105,7 @@ export default async function WonderTopicPage({ params }: Params) {
       <div className="relative overflow-hidden border-b border-border/70">
         <Constellation className="absolute -right-10 top-0 h-full w-[60%] opacity-50" seed={hashString(t.slug) % 997} count={9} field={50} />
         <Container className="relative py-12 md:py-16">
-          <Breadcrumbs items={[{ label: "Wonder & Purpose", href: "/wonder-and-purpose" }, { label: t.title }]} />
+          <Breadcrumbs items={[{ label: "Sandbox", href: "/sandbox" }, { label: t.title }]} />
           <h1 className="mt-6 max-w-3xl font-display text-4xl font-semibold tracking-tight sm:text-5xl">{t.title}</h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">{t.description}</p>
           <p className="mt-5 font-mono text-xs text-muted">
@@ -125,7 +125,7 @@ export default async function WonderTopicPage({ params }: Params) {
             <ul className="space-y-3">
               {articles.map((a) => (
                 <li key={a.slug}>
-                  <Link href={`/wonder-and-purpose/${t.slug}/${a.slug}`} className="block rounded-[var(--radius-card)] border border-border bg-surface px-5 py-4 transition-colors hover:border-accent/45">
+                  <Link href={`/sandbox/${t.slug}/${a.slug}`} className="block rounded-[var(--radius-card)] border border-border bg-surface px-5 py-4 transition-colors hover:border-accent/45">
                     <p className="font-mono text-[0.7rem] text-muted">
                       {a.frontmatter.kind} · {formatDate(a.frontmatter.date)} · {a.readingMinutes} min read
                       {a.frontmatter.draft && <span className="text-warm"> · draft</span>}

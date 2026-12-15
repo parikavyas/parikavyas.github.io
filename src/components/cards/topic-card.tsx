@@ -5,7 +5,7 @@ import { hashString } from "@/lib/utils";
 import { formatDate } from "@/lib/dates";
 
 /**
- * Card for a Wonder & Purpose topic or a Learn topic. Each gets its own
+ * Card for a Sandbox topic or a Learn topic. Each gets its own
  * seeded constellation (Wonder) or orbit (Learn) so no two look alike.
  */
 export function TopicCard({

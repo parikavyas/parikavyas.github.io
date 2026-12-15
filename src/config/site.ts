@@ -40,7 +40,7 @@ export const siteConfig = {
    * and set `src` to e.g. "/images/profile/parika.jpg".
    */
   portrait: {
-    src: null as string | null,
+    src: "/images/profile/parika.jpg" as string | null,
     alt: "Portrait of Parika Vyas",
   },
 

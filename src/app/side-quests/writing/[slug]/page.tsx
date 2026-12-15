@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const w = getWriting(slug);
   if (!w) return {};
   return {
-    ...canonical(`/beyond-the-desk/writing/${slug}`),
+    ...canonical(`/side-quests/writing/${slug}`),
     title: w.frontmatter.title,
     description: w.frontmatter.excerpt,
     robots: w.frontmatter.draft ? { index: false, follow: false } : undefined,
@@ -38,7 +38,7 @@ export default async function WritingPage({ params }: Params) {
     <>
       <ReadingProgress targetId="article" />
       <ArticleHeader
-        crumbs={[{ label: "Beyond the Desk", href: "/beyond-the-desk" }, { label: "Between the Lines", href: "/beyond-the-desk#between-the-lines" }, { label: w.frontmatter.title }]}
+        crumbs={[{ label: "Side Quests", href: "/side-quests" }, { label: "Between the Lines", href: "/side-quests#between-the-lines" }, { label: w.frontmatter.title }]}
         kind={w.frontmatter.form}
         title={w.frontmatter.title}
         date={w.frontmatter.date}

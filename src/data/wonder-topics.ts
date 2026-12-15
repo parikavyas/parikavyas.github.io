@@ -1,5 +1,5 @@
 /**
- * Wonder & Purpose topic collections.
+ * Sandbox topic collections.
  *
  * These eight are starting suggestions. They are marked "draft", which means
  * they show up while you preview locally but are hidden on the live site.
@@ -8,7 +8,7 @@
  * Articles for a topic go in content/wonder-and-purpose/<slug>/*.md(x).
  * Papers, decks, PDFs, videos and links go in `resources` below.
  * Reorder by changing `order`. Rename by changing `title` (keep `slug` stable
- * so links keep working). See docs/CONTENT_GUIDE.md → "Wonder & Purpose".
+ * so links keep working). See docs/CONTENT_GUIDE.md → "Sandbox".
  */
 import { parseList, wonderTopicSchema } from "@/lib/schemas";
 

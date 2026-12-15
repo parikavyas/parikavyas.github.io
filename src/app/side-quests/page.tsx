@@ -16,8 +16,8 @@ import { formatDate } from "@/lib/dates";
 import { showDrafts } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  ...canonical("/beyond-the-desk"),
-  title: "Beyond the Desk",
+  ...canonical("/side-quests"),
+  title: "Side Quests",
   description: "Cooking, dancing and creative writing — the parts of life that happen away from the keyboard.",
 };
 
@@ -34,8 +34,8 @@ export default function BeyondTheDeskPage() {
   return (
     <>
       <PageHeader
-        eyebrow="06 · Beyond the Desk"
-        title="Beyond the Desk"
+        eyebrow="06 · Side Quests"
+        title="Side Quests"
         subtitle="Food, movement and words — the parts of life that happen away from the keyboard."
         motif="beyond"
       />
@@ -90,7 +90,7 @@ export default function BeyondTheDeskPage() {
             <ul className="divide-y divide-border border-y border-border">
               {writing.map((w) => (
                 <li key={w.slug}>
-                  <Link href={`/beyond-the-desk/writing/${w.slug}`} className="group grid gap-1 py-5 sm:grid-cols-[8rem_1fr]">
+                  <Link href={`/side-quests/writing/${w.slug}`} className="group grid gap-1 py-5 sm:grid-cols-[8rem_1fr]">
                     <span className="font-mono text-[0.7rem] uppercase tracking-[0.15em] text-warm">{w.frontmatter.form}</span>
                     <span>
                       <span className="font-display text-xl font-semibold transition-colors group-hover:text-accent">{w.frontmatter.title}</span>

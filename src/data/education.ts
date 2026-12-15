@@ -1,4 +1,4 @@
-/** Work → Education. Empty lists and dates are hidden. */
+/** Journey → education. Empty lists and dates are hidden. */
 import { educationSchema, parseList } from "@/lib/schemas";
 
 const entries = [

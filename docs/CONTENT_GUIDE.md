@@ -27,13 +27,13 @@ Fix it and save — the page reloads.
 2. [Homepage introduction](#change-the-homepage-introduction)
 3. [Profile photograph](#replace-the-profile-photograph)
 4. [Social links and email](#update-social-links)
-5. [Work experience](#add-or-edit-a-work-experience)
+5. [Journey entries](#add-or-edit-a-journey-entry)
 6. [Awards](#add-an-award)
 7. [Education](#update-education)
 8. [Projects](#add-a-project)
 9. [Connect a GitHub repository](#connect-a-github-repository)
 10. [New project category](#add-a-new-project-category)
-11. [Wonder & Purpose topic](#add-a-wonder--purpose-topic)
+11. [Sandbox topic](#add-a-sandbox-topic)
 12. [Publish an article](#publish-an-article)
 13. [PDFs and slide decks](#add-a-pdf-or-slide-deck)
 14. [Learning topic](#create-a-learning-topic)
@@ -112,7 +112,15 @@ social: {
 Set any of them to `null` to hide it everywhere (homepage and footer). The
 footer wording lives in `footer` in the same file.
 
-## Add or edit a Work experience
+## Add or edit a Journey entry
+
+The Journey page (`/journey`) is one timeline, newest first. **The order
+lives in `src/data/journey.ts`**: chapters top to bottom, items inside each
+chapter newest first, referenced by id. The details of each entry live in the
+files below. Anything not listed in `journey.ts` shows up in a final "More"
+chapter.
+
+### Roles
 
 Open `src/data/experience.ts`. Each organisation is one entry. Only `id`,
 `organization` and `order` are required:
@@ -219,13 +227,13 @@ Add an entry to `src/data/project-categories.ts`:
 vision, graph, federated, privacy, retrieval, generative, agentic. The
 section, filter option and right-hand menu entry appear automatically.
 
-## Add a Wonder & Purpose topic
+## Add a Sandbox topic
 
 `src/data/wonder-topics.ts`:
 
 ```ts
 {
-  slug: "ai-for-social-good",          // URL: /wonder-and-purpose/ai-for-social-good
+  slug: "ai-for-social-good",          // URL: /sandbox/ai-for-social-good
   title: "AI for Social Good",
   description: "One line about the collection.",
   status: "published",                 // "draft" = only visible in local preview

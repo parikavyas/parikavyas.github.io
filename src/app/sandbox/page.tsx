@@ -12,8 +12,8 @@ import { visibleWonderTopics } from "@/lib/visibility";
 import { formatDate } from "@/lib/dates";
 
 export const metadata: Metadata = {
-  ...canonical("/wonder-and-purpose"),
-  title: "Wonder & Purpose",
+  ...canonical("/sandbox"),
+  title: "Sandbox",
   description: "Things I care deeply about, questions I keep coming back to, and ideas I can’t stop exploring.",
 };
 
@@ -34,8 +34,8 @@ export default function WonderPage() {
   return (
     <>
       <PageHeader
-        eyebrow="04 · Wonder & Purpose"
-        title="Wonder & Purpose"
+        eyebrow="04 · Sandbox"
+        title="Sandbox"
         subtitle="Things I care deeply about, questions I keep coming back to, and ideas I can’t stop exploring."
         motif="wonder"
       />
@@ -48,7 +48,7 @@ export default function WonderPage() {
                 return (
                   <TopicCard
                     key={t.slug}
-                    href={`/wonder-and-purpose/${t.slug}`}
+                    href={`/sandbox/${t.slug}`}
                     title={t.title}
                     description={t.description}
                     meta={count ? `${count} item${count === 1 ? "" : "s"}` : "Being gathered"}
@@ -71,7 +71,7 @@ export default function WonderPage() {
             <ul className="divide-y divide-border rounded-[var(--radius-card)] border border-border bg-surface">
               {articles.map((a) => (
                 <li key={`${a.topic.slug}/${a.slug}`}>
-                  <Link href={`/wonder-and-purpose/${a.topic.slug}/${a.slug}`} className="block px-5 py-4 transition-colors hover:bg-surface-elevated/50">
+                  <Link href={`/sandbox/${a.topic.slug}/${a.slug}`} className="block px-5 py-4 transition-colors hover:bg-surface-elevated/50">
                     <p className="font-mono text-[0.7rem] text-muted">
                       {a.frontmatter.kind} · {a.topic.title} · {formatDate(a.frontmatter.date)}
                     </p>
@@ -90,7 +90,7 @@ export default function WonderPage() {
               {questions.map(({ q, topic }) => (
                 <li key={q} className="rounded-[var(--radius-card)] border border-border bg-surface px-5 py-4">
                   <p className="font-display text-[1.05rem]">{q}</p>
-                  <Link href={`/wonder-and-purpose/${topic.slug}`} className="mt-1 inline-block font-mono text-[0.7rem] text-accent hover:underline">
+                  <Link href={`/sandbox/${topic.slug}`} className="mt-1 inline-block font-mono text-[0.7rem] text-accent hover:underline">
                     {topic.title}
                   </Link>
                 </li>
