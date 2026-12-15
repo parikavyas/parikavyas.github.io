@@ -1,5 +1,5 @@
 /**
- * Beyond the Desk galleries.
+ * Side Quests galleries.
  *
  * Kitchen photos: put images in public/images/cooking/ and add an entry.
  * Dance: photos in public/images/dancing/, videos as YouTube/Vimeo ids or files.

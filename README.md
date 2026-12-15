@@ -1,7 +1,7 @@
 # Parika Vyas — personal portfolio
 
 A personal universe: what I do, build, learn and wonder about. Six pages —
-**Hello, Journey, Projects, Wonder & Purpose, Learn, Beyond the Desk** — built
+**Hello, Journey, Projects, Sandbox, Learn, Side Quests** — built
 with Next.js (App Router), TypeScript, Tailwind CSS and MDX, deployed on Vercel.
 
 ## Run it locally

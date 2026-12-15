@@ -259,11 +259,11 @@ export default async function ProjectPage({ params }: Params) {
           )}
           {wonder.length > 0 && (
             <>
-              <h3 className="mt-8 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted">Wonder &amp; Purpose</h3>
+              <h3 className="mt-8 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted">Sandbox</h3>
               <ul className="mt-3 space-y-2">
                 {wonder.map((t) => (
                   <li key={t.slug}>
-                    <Link href={`/wonder-and-purpose/${t.slug}`} className="text-accent hover:underline">
+                    <Link href={`/sandbox/${t.slug}`} className="text-accent hover:underline">
                       {t.title}
                     </Link>
                   </li>

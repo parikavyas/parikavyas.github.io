@@ -177,8 +177,8 @@ export default async function LearningTopicPage({ params }: Params) {
               ))}
               {relWonder.map((w) => (
                 <li key={w.slug}>
-                  <Link href={`/wonder-and-purpose/${w.slug}`} className="text-accent hover:underline">
-                    Wonder &amp; Purpose · {w.title}
+                  <Link href={`/sandbox/${w.slug}`} className="text-accent hover:underline">
+                    Sandbox · {w.title}
                   </Link>
                 </li>
               ))}

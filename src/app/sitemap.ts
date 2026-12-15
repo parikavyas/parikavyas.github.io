@@ -22,11 +22,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...primaryNav.map((n) => entry(n.href === "/" ? "" : n.href, siteConfig.lastUpdated)),
     ...projects.filter((p) => p.status !== "Planned").map((p) => entry(`/projects/${p.slug}`, p.updated)),
-    ...topics.map((t) => entry(`/wonder-and-purpose/${t.slug}`, t.updated)),
+    ...topics.map((t) => entry(`/sandbox/${t.slug}`, t.updated)),
     ...topics.flatMap((t) =>
       getWonderArticles(t.slug)
         .filter((a) => published(a.frontmatter))
-        .map((a) => entry(`/wonder-and-purpose/${t.slug}/${a.slug}`, a.frontmatter.updated ?? a.frontmatter.date)),
+        .map((a) => entry(`/sandbox/${t.slug}/${a.slug}`, a.frontmatter.updated ?? a.frontmatter.date)),
     ),
     ...learn.map((t) => entry(`/learn/${t.slug}`, t.updated)),
     ...learn.flatMap((t) =>
@@ -36,6 +36,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
     ...getWritings()
       .filter((w) => published(w.frontmatter))
-      .map((w) => entry(`/beyond-the-desk/writing/${w.slug}`, w.frontmatter.updated ?? w.frontmatter.date)),
+      .map((w) => entry(`/side-quests/writing/${w.slug}`, w.frontmatter.updated ?? w.frontmatter.date)),
   ];
 }

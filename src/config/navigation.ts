@@ -10,7 +10,7 @@ export const primaryNav: NavItem[] = [
   { href: "/", label: "Hello", description: "Where it all begins" },
   { href: "/journey", label: "Journey", description: "Roles, education and recognition in order" },
   { href: "/projects", label: "Projects", description: "A technical implementation library" },
-  { href: "/wonder-and-purpose", label: "Wonder & Purpose", description: "Questions I keep coming back to" },
+  { href: "/sandbox", label: "Sandbox", description: "Questions I keep coming back to" },
   { href: "/learn", label: "Learn", description: "A living record of what I'm learning" },
-  { href: "/beyond-the-desk", label: "Beyond the Desk", description: "Food, dance and writing" },
+  { href: "/side-quests", label: "Side Quests", description: "Food, dance and writing" },
 ];

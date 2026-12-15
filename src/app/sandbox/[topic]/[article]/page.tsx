@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const a = getWonderArticle(topic, article);
   if (!a) return {};
   return {
-    ...canonical(`/wonder-and-purpose/${topic}/${article}`),
+    ...canonical(`/sandbox/${topic}/${article}`),
     title: a.frontmatter.title,
     description: a.frontmatter.description,
     openGraph: { type: "article", title: a.frontmatter.title, description: a.frontmatter.description },
@@ -40,7 +40,7 @@ export default async function WonderArticlePage({ params }: Params) {
     <>
       <ReadingProgress targetId="article" />
       <ArticleHeader
-        crumbs={[{ label: "Wonder & Purpose", href: "/wonder-and-purpose" }, { label: t.title, href: `/wonder-and-purpose/${t.slug}` }, { label: a.frontmatter.title }]}
+        crumbs={[{ label: "Sandbox", href: "/sandbox" }, { label: t.title, href: `/sandbox/${t.slug}` }, { label: a.frontmatter.title }]}
         kind={a.frontmatter.kind}
         title={a.frontmatter.title}
         description={a.frontmatter.description}

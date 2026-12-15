@@ -396,7 +396,7 @@ export function Portal({ className }: SvgProps) {
 
 /* ------------------------------------------------------------------ */
 
-/** Warmer, organic forms for Beyond the Desk. */
+/** Warmer, organic forms for Side Quests. */
 export function OrganicForms({ className, seed = 21 }: SvgProps & { seed?: number }) {
   const rand = seededRandom(seed);
   const blobs = Array.from({ length: 4 }, (_, i) => {

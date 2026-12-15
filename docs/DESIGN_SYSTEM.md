@@ -21,7 +21,7 @@ Defined once in `src/app/globals.css` (`:root`) and exposed to Tailwind via `@th
 | `--text` | `#F5F5F0` | `text-text` | Primary text |
 | `--text-muted` | `#A5B2C8` | `text-muted` | Secondary text |
 | `--border` | `#263650` | `border-border` | Hairlines |
-| `--warm` | `#F2B880` | `text-warm` | Beyond the Desk warmth, dev placeholders |
+| `--warm` | `#F2B880` | `text-warm` | Side Quests warmth, dev placeholders |
 
 **Yellow is reserved for:** active navigation and its underline, section
 numbers, important links, primary buttons, the active scrollspy marker,

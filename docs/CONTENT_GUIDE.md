@@ -33,7 +33,7 @@ Fix it and save — the page reloads.
 8. [Projects](#add-a-project)
 9. [Connect a GitHub repository](#connect-a-github-repository)
 10. [New project category](#add-a-new-project-category)
-11. [Wonder & Purpose topic](#add-a-wonder--purpose-topic)
+11. [Sandbox topic](#add-a-sandbox-topic)
 12. [Publish an article](#publish-an-article)
 13. [PDFs and slide decks](#add-a-pdf-or-slide-deck)
 14. [Learning topic](#create-a-learning-topic)
@@ -227,13 +227,13 @@ Add an entry to `src/data/project-categories.ts`:
 vision, graph, federated, privacy, retrieval, generative, agentic. The
 section, filter option and right-hand menu entry appear automatically.
 
-## Add a Wonder & Purpose topic
+## Add a Sandbox topic
 
 `src/data/wonder-topics.ts`:
 
 ```ts
 {
-  slug: "ai-for-social-good",          // URL: /wonder-and-purpose/ai-for-social-good
+  slug: "ai-for-social-good",          // URL: /sandbox/ai-for-social-good
   title: "AI for Social Good",
   description: "One line about the collection.",
   status: "published",                 // "draft" = only visible in local preview

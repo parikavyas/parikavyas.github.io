@@ -1,7 +1,7 @@
 /**
  * One abstract motif per primary page, composed from the primitives.
  * Hello: origin portal · Work: interconnected pathways · Projects: node universe
- * Wonder & Purpose: constellations · Learn: expanding orbits · Beyond: organic forms
+ * Sandbox: constellations · Learn: expanding orbits · Beyond: organic forms
  */
 import { cn } from "@/lib/utils";
 import {

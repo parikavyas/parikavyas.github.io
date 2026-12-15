@@ -160,7 +160,7 @@ export const projectSchema = z.object({
 export type Project = z.infer<typeof projectSchema>;
 export type ProjectInput = z.input<typeof projectSchema>;
 
-/* ---------------- Wonder & Purpose ---------------- */
+/* ---------------- Sandbox ---------------- */
 
 export const wonderResourceTypes = [
   "Research paper",
@@ -255,7 +255,7 @@ export const learningTopicSchema = z.object({
 });
 export type LearningTopic = z.infer<typeof learningTopicSchema>;
 
-/* ---------------- Beyond the Desk ---------------- */
+/* ---------------- Side Quests ---------------- */
 
 export const kitchenItemSchema = z.object({
   id: z.string(),
