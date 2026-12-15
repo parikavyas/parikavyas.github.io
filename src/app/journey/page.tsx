@@ -17,8 +17,8 @@ import { isDev } from "@/lib/utils";
 import type { Award, Education, Experience } from "@/lib/schemas";
 
 export const metadata: Metadata = {
-  ...canonical("/work"),
-  title: "Work",
+  ...canonical("/journey"),
+  title: "Journey",
   description: "My path so far, newest first: roles, education and recognition in one timeline.",
 };
 
@@ -109,14 +109,14 @@ function ExperienceItem({ e }: { e: Experience }) {
   return <ExperienceCard experience={e} period={period} related={related} devHints={isDev} />;
 }
 
-export default function WorkPage() {
+export default function JourneyPage() {
   const story = chapters();
   const toc = story.map(({ chapter }) => ({ id: chapter.id, label: chapter.title }));
 
   return (
     <>
       <PageHeader
-        eyebrow="02 · Work"
+        eyebrow="02 · Journey"
         title="The path so far"
         subtitle="Roles, education and recognition in one timeline, newest first. Flip a role card for the story behind it."
         motif="work"

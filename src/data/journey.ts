@@ -1,5 +1,5 @@
 /**
- * Work page → the single timeline.
+ * Journey page (/journey) → the single timeline.
  *
  * Roles, education and awards are told as one story, newest first, so a
  * visitor who doesn't know you can follow the order. The details of each

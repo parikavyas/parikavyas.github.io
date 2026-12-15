@@ -1,5 +1,5 @@
 /**
- * Work → Awards & Recognitions.
+ * Journey → awards & recognitions.
  * Add `year`, `issuer` and `description` once verified. Empty fields are hidden.
  */
 import { awardSchema, parseList } from "@/lib/schemas";

@@ -1,5 +1,5 @@
 /**
- * Work → Experience.
+ * Journey → roles.
  *
  * Every field except `id`, `organization` and `order` is optional. Anything
  * left empty shows as "to be added" (only visible as a marked placeholder in

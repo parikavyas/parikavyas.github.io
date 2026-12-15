@@ -27,7 +27,7 @@ Fix it and save — the page reloads.
 2. [Homepage introduction](#change-the-homepage-introduction)
 3. [Profile photograph](#replace-the-profile-photograph)
 4. [Social links and email](#update-social-links)
-5. [Work experience](#add-or-edit-a-work-experience)
+5. [Journey entries](#add-or-edit-a-journey-entry)
 6. [Awards](#add-an-award)
 7. [Education](#update-education)
 8. [Projects](#add-a-project)
@@ -112,7 +112,15 @@ social: {
 Set any of them to `null` to hide it everywhere (homepage and footer). The
 footer wording lives in `footer` in the same file.
 
-## Add or edit a Work experience
+## Add or edit a Journey entry
+
+The Journey page (`/journey`) is one timeline, newest first. **The order
+lives in `src/data/journey.ts`**: chapters top to bottom, items inside each
+chapter newest first, referenced by id. The details of each entry live in the
+files below. Anything not listed in `journey.ts` shows up in a final "More"
+chapter.
+
+### Roles
 
 Open `src/data/experience.ts`. Each organisation is one entry. Only `id`,
 `organization` and `order` are required:
