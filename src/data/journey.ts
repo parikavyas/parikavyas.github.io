@@ -1,10 +1,11 @@
 /**
  * Journey page (/journey) → the single timeline.
  *
- * Roles, education and awards are told as one story, newest first, so a
- * visitor who doesn't know you can follow the order. The details of each
- * entry still live in experience.ts, education.ts and awards.ts; this file
- * only says *where in the story* each one sits.
+ * Roles and education are told as one story, newest first, so a visitor who
+ * doesn't know you can follow the order. The details of each entry live in
+ * experience.ts and education.ts; this file only says *where in the story*
+ * each one sits. Awards are not on the timeline: they get their own section
+ * below it, ordered by `order` in awards.ts.
  *
  * - `chapters` appear top to bottom (newest first). Each becomes an anchor in
  *   the "On this page" menu.
@@ -18,8 +19,7 @@
  */
 export type JourneyRef =
   | { kind: "experience"; id: string }
-  | { kind: "education"; id: string }
-  | { kind: "award"; id: string };
+  | { kind: "education"; id: string };
 
 export interface JourneyChapter {
   id: string;
@@ -31,7 +31,6 @@ export interface JourneyChapter {
 
 const role = (id: string): JourneyRef => ({ kind: "experience", id });
 const study = (id: string): JourneyRef => ({ kind: "education", id });
-const award = (id: string): JourneyRef => ({ kind: "award", id });
 
 export const journey: JourneyChapter[] = [
   {
@@ -42,13 +41,7 @@ export const journey: JourneyChapter[] = [
   {
     id: "consulting-and-ai",
     title: "Consulting & applied AI",
-    items: [
-      role("zs-associates"),
-      award("pets-prize"),
-      award("client-innovation"),
-      award("agile-innovation"),
-      award("early-adopter"),
-    ],
+    items: [role("zs-associates")],
   },
   {
     id: "community",
@@ -61,16 +54,8 @@ export const journey: JourneyChapter[] = [
     items: [
       study("bit-mesra"),
       role("illinois-tech"),
-      award("summer-fellowship"),
-      award("best-poster"),
-      award("ug-research-grant"),
       role("microtek"),
       role("forbes-marshall"),
     ],
-  },
-  {
-    id: "early-years",
-    title: "Early years",
-    items: [award("maharashtra-merit"), award("best-girl-academic"), award("most-promising")],
   },
 ];
